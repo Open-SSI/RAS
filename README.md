@@ -92,10 +92,12 @@ This runs the base agent three times, takes four improvement steps, and evaluate
 ## Citation
 
 ```bibtex
-@misc{wen2026ras,
-  title={Recursive Autonomous Science through Self-Improving Agent Harnessing},
-  author={The OpenSSI Team},
-  year={2026}
+@online{wen2026ras,
+        author = {{The OpenSSI Team}},
+        title = {Recursive Autonomous Science through Self-Improving Agent Harnessing},
+        date = {2026-11-03},
+        year = {2026},
+        url = {https://ras.open-ssi.org/paper.pdf},
 }
 
 @article{wen2026autonomous,
