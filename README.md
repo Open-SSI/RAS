@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://ras.open-ssi.org/paper.pdf"><img src="https://img.shields.io/badge/📄_Paper-1F9BBA?style=for-the-badge&logoColor=white" alt="Paper"></a>
-  <a href="https://ras.autonomous-science-bench.ai"><img src="https://img.shields.io/badge/🌐_Project_Page-6C63E3?style=for-the-badge&logoColor=white" alt="Project page"></a>
+  <a href="https://ras.open-ssi.org"><img src="https://img.shields.io/badge/🌐_Project_Page-6C63E3?style=for-the-badge&logoColor=white" alt="Project page"></a>
   <a href="https://arxiv.org/abs/2610.18449"><img src="https://img.shields.io/badge/🧪_Autonomous_Science_Bench-DC143C?style=for-the-badge&logoColor=white" alt="Autonomous Science Bench"></a>
   <a href="https://open-ssi.org"><img src="https://img.shields.io/badge/🔭_Open--SSI-0F766E?style=for-the-badge&logoColor=white" alt="Open-SSI"></a>
 </p>
