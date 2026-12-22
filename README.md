@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ras.open-ssi.org/paper.pdf"><img src="https://img.shields.io/badge/📄_Paper-1F9BBA?style=for-the-badge&logoColor=white" alt="Paper"></a>
+  <a href="https://arxiv.org/pdf/2612.33746"><img src="https://img.shields.io/badge/📄_Paper-1F9BBA?style=for-the-badge&logoColor=white" alt="Paper"></a>
   <a href="https://ras.open-ssi.org"><img src="https://img.shields.io/badge/🌐_Project_Page-6C63E3?style=for-the-badge&logoColor=white" alt="Project page"></a>
   <a href="https://arxiv.org/abs/2610.18449"><img src="https://img.shields.io/badge/🧪_Autonomous_Science_Bench-DC143C?style=for-the-badge&logoColor=white" alt="Autonomous Science Bench"></a>
   <a href="https://open-ssi.org"><img src="https://img.shields.io/badge/🔭_Open--SSI-0F766E?style=for-the-badge&logoColor=white" alt="Open-SSI"></a>
@@ -93,12 +93,12 @@ This runs the base agent three times, takes four improvement steps, and evaluate
 ## Citation
 
 ```bibtex
-@online{wen2026ras,
-        author = {{The OpenSSI Team}},
-        title = {Recursive Autonomous Science through Self-Improving Agent Harnessing},
-        date = {2026-11-03},
-        year = {2026},
-        url = {https://ras.open-ssi.org/paper.pdf},
+@article{wen2026ras,
+  title={Recursive Autonomous Science through Self-Improving Agent Harnessing},
+  author={Yibo Wen and Maojiang Su and Jiale Chen and Ali ElSheikh and Weimin Wu and Chenwei Wu and Mohit Bansal and Han Liu},
+  journal={arXiv preprint arXiv:2612.33746},
+  year={2026},
+  url={https://arxiv.org/abs/2612.33746}
 }
 
 @article{wen2026autonomous,
